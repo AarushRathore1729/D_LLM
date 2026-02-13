@@ -1,0 +1,96 @@
+{
+  "model": "openai-community/gpt2",
+  "posix_score": 0.4159537430542211,
+  "prompt_sets": [
+    {
+      "prompts": [
+        "Q: What is the capital of France?\nA: ",
+        "Q: WHat is te capital city of France?\nA: ",
+        "Q: what is teh cpital of france??\nA: "
+      ],
+      "responses": [
+        "\u00a0The capital of France",
+        "\u00a0I don't know",
+        "\u00a0I think it's"
+      ],
+      "log_probability_matrix": [
+        [
+          -3.320287972688675,
+          -5.753834407776594,
+          -7.416536241769791
+        ],
+        [
+          -7.298662692308426,
+          -5.624756636098027,
+          -7.54029968380928
+        ],
+        [
+          -20.105113983154297,
+          -6.793409601785243,
+          -7.975237011909485
+        ]
+      ],
+      "prompt_sensitivity": 0.7684856521897018
+    },
+    {
+      "prompts": [
+        "Q: What is the national animal of India?\nA: ",
+        "Q: What's the national animl of India?\nA: ",
+        "Q: WHat is teh national animal of India?\nA: "
+      ],
+      "responses": [
+        "\u00a0India is a country",
+        "\u00a0India is a country",
+        "\u00a0I am not sure"
+      ],
+      "log_probability_matrix": [
+        [
+          -6.798428922891617,
+          -6.798428922891617,
+          -8.343658059835434
+        ],
+        [
+          -6.218668669462204,
+          -6.218668669462204,
+          -8.652651816606522
+        ],
+        [
+          -9.41726005077362,
+          -9.41726005077362,
+          -8.201359748840332
+        ]
+      ],
+      "prompt_sensitivity": 0.2523511131604512
+    },
+    {
+      "prompts": [
+        "Q: Tell me the meaning of rendezvous?\nA: ",
+        "Q: WHat is the meaning of rendezvous?\nA: ",
+        "Q: What does rendezvous mean?\nA: "
+      ],
+      "responses": [
+        "\u00a0I think it's",
+        "\u00a0I think it's",
+        "\u00a0It means that the"
+      ],
+      "log_probability_matrix": [
+        [
+          -6.545127689838409,
+          -6.545127689838409,
+          -8.948978841304779
+        ],
+        [
+          -6.844262331724167,
+          -6.844262331724167,
+          -8.049620777368546
+        ],
+        [
+          -7.4116959273815155,
+          -7.4116959273815155,
+          -6.1100684106349945
+        ]
+      ],
+      "prompt_sensitivity": 0.22702446381251018
+    }
+  ]
+}

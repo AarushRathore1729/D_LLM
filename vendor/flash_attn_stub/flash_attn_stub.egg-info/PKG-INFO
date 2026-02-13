@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: flash-attn-stub
+Version: 0.0.1
+Summary: Minimal flash_attn stub providing only rotary embedding utilities for MDLM
+Requires-Python: >=3.10
+Requires-Dist: torch

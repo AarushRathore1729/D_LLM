@@ -1,0 +1,96 @@
+{
+  "model": "openai-community/gpt2",
+  "posix_score": 0.27726411934973944,
+  "prompt_sets": [
+    {
+      "prompts": [
+        "Q: What is the capital of France?\nA: ",
+        "Q: WHat is te capital city of France?\nA: ",
+        "Q: what is teh cpital of france??\nA: "
+      ],
+      "responses": [
+        "\u00a0The capital of France is Paris. \u00a0It is the capital of France",
+        "\u00a0I don't know. I don't know if it's a French word",
+        "\u00a0I think it's a bit of a misnomer. \u00a0I"
+      ],
+      "log_probability_matrix": [
+        [
+          -12.82160884491168,
+          -21.718688001972623,
+          -23.02533082064474
+        ],
+        [
+          -19.025686111010145,
+          -20.778934575326275,
+          -23.590172655443894
+        ],
+        [
+          -33.66614674293669,
+          -27.169010047451593,
+          -23.69831871567294
+        ]
+      ],
+      "prompt_sensitivity": 0.36624560435575404
+    },
+    {
+      "prompts": [
+        "Q: What is the national animal of India?\nA: ",
+        "Q: What's the national animl of India?\nA: ",
+        "Q: WHat is teh national animal of India?\nA: "
+      ],
+      "responses": [
+        "\u00a0India is a country of animals. \u00a0It is a country of animals",
+        "\u00a0India is a country of people who are not afraid to speak their mind.",
+        "\u00a0I am not sure. I am not sure if it is a national animal"
+      ],
+      "log_probability_matrix": [
+        [
+          -21.29436021123547,
+          -29.53225365281105,
+          -26.171841144561768
+        ],
+        [
+          -28.239472881832626,
+          -25.464845567941666,
+          -33.46765112876892
+        ],
+        [
+          -25.307306294387672,
+          -32.23390245437622,
+          -23.230217546224594
+        ]
+      ],
+      "prompt_sensitivity": 0.3643081344368208
+    },
+    {
+      "prompts": [
+        "Q: Tell me the meaning of rendezvous?\nA: ",
+        "Q: WHat is the meaning of rendezvous?\nA: ",
+        "Q: What does rendezvous mean?\nA: "
+      ],
+      "responses": [
+        "\u00a0I think it's a good question. \u00a0I think it's a",
+        "\u00a0I think it's a reference to the fact that the two of them are",
+        "\u00a0It means that the ship is in the middle of a docking port. "
+      ],
+      "log_probability_matrix": [
+        [
+          -20.276048515806906,
+          -28.36430868320167,
+          -29.207732640206814
+        ],
+        [
+          -20.705065767047927,
+          -28.388275489211082,
+          -28.426795437932014
+        ],
+        [
+          -21.009408157493453,
+          -29.6473889015615,
+          -25.18053887039423
+        ]
+      ],
+      "prompt_sensitivity": 0.10123861925664339
+    }
+  ]
+}

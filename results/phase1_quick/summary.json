@@ -1,0 +1,12 @@
+{
+  "openai-community/gpt2": {
+    "type": "ar",
+    "posix_score": 0.27726411934973944,
+    "n_prompt_sets": 3
+  },
+  "kuleshov-group/mdlm-no_flashattn-fp32-owt": {
+    "type": "mdlm",
+    "posix_score": 0.06344419064422964,
+    "n_prompt_sets": 3
+  }
+}

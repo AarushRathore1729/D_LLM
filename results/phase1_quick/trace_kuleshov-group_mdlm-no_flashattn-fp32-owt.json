@@ -1,0 +1,96 @@
+{
+  "model": "kuleshov-group/mdlm-no_flashattn-fp32-owt",
+  "posix_score": 0.06344419064422964,
+  "prompt_sets": [
+    {
+      "prompts": [
+        "Q: What is the capital of France?\nA: ",
+        "Q: WHat is te capital city of France?\nA: ",
+        "Q: what is teh cpital of france??\nA: "
+      ],
+      "responses": [
+        "    does   means       Egypt  ",
+        " cer of city capital in Centre for, for,C:C, province I",
+        " b b be b b b b h-- : non Greek is b b"
+      ],
+      "log_probability_matrix": [
+        [
+          -2.413926185049505,
+          -7.039009198621156,
+          -6.1654110305670855
+        ],
+        [
+          -4.277000376563665,
+          -5.175193062166677,
+          -6.386854153448988
+        ],
+        [
+          -4.137651752955992,
+          -5.4077906588440365,
+          -4.768254867306139
+        ]
+      ],
+      "prompt_sensitivity": 0.09061425981204459
+    },
+    {
+      "prompts": [
+        "Q: What is the national animal of India?\nA: ",
+        "Q: What's the national animl of India?\nA: ",
+        "Q: WHat is teh national animal of India?\nA: "
+      ],
+      "responses": [
+        " was, other the the What -- productification part --ificationEificationificationification",
+        ":and?\":\" what?\"? what why noun's why:: differentiate<|endoftext|>",
+        " aWHWH\n a:WH isAWQ: that: WHH"
+      ],
+      "log_probability_matrix": [
+        [
+          -5.994315627416398,
+          -6.318972105593003,
+          -5.904683679149868
+        ],
+        [
+          -6.60019930165337,
+          -5.841486528758877,
+          -6.332894729799081
+        ],
+        [
+          -5.903635311612933,
+          -5.778088661602858,
+          -6.357787425287343
+        ]
+      ],
+      "prompt_sensitivity": 0.017869207038086653
+    },
+    {
+      "prompts": [
+        "Q: Tell me the meaning of rendezvous?\nA: ",
+        "Q: WHat is the meaning of rendezvous?\nA: ",
+        "Q: What does rendezvous mean?\nA: "
+      ],
+      "responses": [
+        " Integer rend_ D\ufffd \n, vl StainlessA rend es or rend",
+        " A in + R dawn k; k rend rend rend end rend rend rendrav",
+        " t ? ? ?| : ?,: ?i |\n |? ?"
+      ],
+      "log_probability_matrix": [
+        [
+          -8.233012207442279,
+          -6.528419914064197,
+          -4.516464362298901
+        ],
+        [
+          -7.616541445270449,
+          -4.944223614200495,
+          -3.3781935993872505
+        ],
+        [
+          -8.536000822966432,
+          -7.9965884240570855,
+          -5.098075781097707
+        ]
+      ],
+      "prompt_sensitivity": 0.0818491050825577
+    }
+  ]
+}

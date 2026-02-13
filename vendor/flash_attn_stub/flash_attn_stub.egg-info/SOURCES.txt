@@ -1,0 +1,9 @@
+pyproject.toml
+flash_attn/__init__.py
+flash_attn/layers/__init__.py
+flash_attn/layers/rotary.py
+flash_attn_stub.egg-info/PKG-INFO
+flash_attn_stub.egg-info/SOURCES.txt
+flash_attn_stub.egg-info/dependency_links.txt
+flash_attn_stub.egg-info/requires.txt
+flash_attn_stub.egg-info/top_level.txt
